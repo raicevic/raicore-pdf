@@ -2,11 +2,11 @@
 
   <!-- Central package versions. Only permissively licensed dependencies (MIT/BSD/Apache-2.0) may be shipped. -->
   <ItemGroup Label="Runtime">
-    <PackageVersion Include="AngleSharp" Version="1.10.5" />
-    <PackageVersion Include="AngleSharp.Css" Version="1.5.0" />
-    <PackageVersion Include="HarfBuzzSharp" Version="14.4.0.200" />
+    <PackageVersion Include="AngleSharp" Version="1.11.0" />
+    <PackageVersion Include="AngleSharp.Css" Version="1.6.0" />
+    <PackageVersion Include="HarfBuzzSharp" Version="15.0.0" />
     <!-- HarfBuzzSharp only brings Windows/macOS/mobile natives; Linux needs this package explicitly. -->
-    <PackageVersion Include="HarfBuzzSharp.NativeAssets.Linux" Version="14.4.0.200" />
+    <PackageVersion Include="HarfBuzzSharp.NativeAssets.Linux" Version="15.0.0" />
     <PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="10.0.15" />
   </ItemGroup>
 
