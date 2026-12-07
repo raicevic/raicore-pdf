@@ -2,11 +2,11 @@
 
   <!-- Central package versions. Only permissively licensed dependencies (MIT/BSD/Apache-2.0) may be shipped. -->
   <ItemGroup Label="Runtime">
-    <PackageVersion Include="AngleSharp" Version="1.10.5" />
-    <PackageVersion Include="AngleSharp.Css" Version="1.5.0" />
-    <PackageVersion Include="HarfBuzzSharp" Version="14.4.0.200" />
+    <PackageVersion Include="AngleSharp" Version="1.11.1" />
+    <PackageVersion Include="AngleSharp.Css" Version="1.6.0" />
+    <PackageVersion Include="HarfBuzzSharp" Version="15.0.0.100" />
     <!-- HarfBuzzSharp only brings Windows/macOS/mobile natives; Linux needs this package explicitly. -->
-    <PackageVersion Include="HarfBuzzSharp.NativeAssets.Linux" Version="14.4.0.200" />
+    <PackageVersion Include="HarfBuzzSharp.NativeAssets.Linux" Version="15.0.0.100" />
     <PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="10.0.15" />
   </ItemGroup>
 
@@ -20,8 +20,8 @@
 
   <ItemGroup Label="Tests only (never shipped)">
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
-    <PackageVersion Include="xunit.v3" Version="4.0.3" />
-    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.1" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
     <PackageVersion Include="PDFtoImage" Version="5.4.0" />
     <PackageVersion Include="SharpFuzz" Version="2.3.0" />
   </ItemGroup>
